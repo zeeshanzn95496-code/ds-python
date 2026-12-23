@@ -1,0 +1,21 @@
+numbers = [0, 1, 0, 3, 12]
+
+position = 0
+
+# Step 1: Move all non-zero elements to the front
+for i in range(len(numbers)):
+
+    if numbers[i] != 0:
+
+        numbers[position] = numbers[i]
+
+        position += 1
+
+# Step 2: Fill the remaining positions with zeros
+while position < len(numbers):
+
+    numbers[position] = 0
+
+    position += 1
+
+print(numbers)

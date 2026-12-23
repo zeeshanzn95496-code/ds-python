@@ -5,7 +5,7 @@ print(len(numbers))          # 5
 
 # Access elements using index
 print(numbers[0])            # 10
-print(numbers[-1])           # 50 (last element)
+print(numbers[-1])      # 50 (last element)
 
 # Add an element at the end
 numbers.append(60)
