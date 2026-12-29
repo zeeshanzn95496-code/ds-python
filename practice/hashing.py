@@ -12,3 +12,4 @@ for num in n:
         print(num, "->", hash_list[num])
     else:
         print(num, "-> 0")
+     
